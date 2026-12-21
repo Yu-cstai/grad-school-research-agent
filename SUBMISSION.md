@@ -1,4 +1,4 @@
-OBS 视频<img width="590" height="719" alt="image" src="https://github.com/user-attachments/assets/a801c228-ec40-4b50-9ca5-eba2d0ed094d" />
+[OBS 视频](https://www.loom.com/share/4a0a769c345747cdbca71bae2b147cbe)<img width="590" height="719" alt="image" src="https://github.com/user-attachments/assets/a801c228-ec40-4b50-9ca5-eba2d0ed094d" />
 
 1　姓名与实际用时
 
