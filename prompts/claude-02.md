@@ -1,0 +1,1 @@
+作为这个选校项目的 Claude Code 协作者，请仅用 Write 工具在 D:\实习\lib\limits.mjs 写一个零依赖 Node ESM 中文函数 export function limitations(query) 返回一条简短中文说明字符串。根据用户是否提及就业/排名/论坛区别说明“公开事实为何不足以证明就业”，明确仍需核实的就业口径与签证条件。不要读文件，不要执行命令，不要修改其他文件。写完用一句话报告。

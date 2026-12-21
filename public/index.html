@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><title>岸线 · 硕士选校调研</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/shore.svg"><link rel="stylesheet" href="/app.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="brand"><img src="/shore.svg" alt="" width="36" height="36"><strong>岸线</strong><span>硕士选校调研</span></div>
+  <div class="tools"><button id="health"><i></i><span>检查服务</span></button><button id="schools">院校目录</button><button id="method">调研方法</button></div>
+</div></header>
+<main class="wrap">
+<section class="hero">
+ <div class="intro"><div class="kicker"><b></b> 新加坡 &nbsp; / &nbsp; 香港 &nbsp; · &nbsp; 2027 入学</div>
+ <h1>想去哪里读硕士<span>？</span></h1>
+ <p>支持计算机、AI 与数据科学。逐项核对官网，再比较申请顺序。</p></div>
+ <img class="city" src="/city.svg" alt="">
+</section>
+<form id="form">
+ <label for="query">我的选校需求</label>
+ <textarea id="query" rows="2" maxlength="400" required placeholder="例如，香港一年制计算机硕士，偏工程实践，学费不超过 40 万港币"></textarea>
+ <div class="form-bottom"><div class="examples"><span>试试</span>
+ <button type="button" data-example="0">题目样例</button><button type="button" data-example="1">香港一年制</button><button type="button" data-example="2">数据科学</button></div>
+ <button class="primary" id="submit" type="submit"><span>开始调研</span><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+</form>
+<section id="progress" aria-live="polite"></section>
+<section id="result" hidden></section>
+<section id="directory" aria-label="院校目录">
+ <div class="sectionTitle"><h2>院校目录</h2><span class="rankSource">QS 2027 世界大学综合排名</span></div>
+ <p>点击校名填入调研需求，点击名次查看排名出处。综合排名不代表专业实力或就业率。</p>
+ <div id="lists"></div>
+</section>
+<section id="welcome">
+ <h2>一份有据可查的选校对比</h2>
+ <div class="steps">
+ <article><svg viewBox="0 0 32 32"><path d="M4 8h24M4 16h24M4 24h24"/><circle cx="11" cy="8" r="3"/><circle cx="21" cy="16" r="3"/><circle cx="14" cy="24" r="3"/></svg><h3>按条件筛选</h3><p>从 8 所学校的 13 个全日制硕士项目中，匹配地区、方向、学制和预算。</p></article>
+ <article><svg viewBox="0 0 32 32"><path d="M18 27H6V4h14l6 6v5M19 4v7h7M10 15h6m-6 4h4"/><circle cx="22" cy="22" r="6"/><path d="m26 26 4 4"/></svg><h3>回到学校官网</h3><p>查看每条信息的网页原文，区分刚刚核实的内容和历史快照。</p></article>
+ <article><svg viewBox="0 0 32 32"><path d="M16 4v24M8 28h16M4 8l24-2M8 8 3 19h10L8 8Zm16-1-5 10h10L24 7ZM3 19q5 7 10 0m6-2q5 7 10 0"/></svg><h3>权衡申请顺序</h3><p>对照实践项目与申请门槛，说明建议的依据，以及还要向学校确认的细节。</p></article>
+ </div>
+</section>
+
+</main>
+<footer class="wrap"><span>岸线 · 选校调研助手</span><span>学校官网为准 &nbsp; / &nbsp; 学费按当地币种展示</span></footer>
+<dialog id="dialog"><div class="dialogHead"><h2 id="dialogTitle"></h2><button id="close" aria-label="关闭">×</button></div><div id="dialogBody"></div></dialog>
+</body></html>

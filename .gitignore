@@ -1,0 +1,9 @@
+.local/
+.env
+.env.*
+*.log
+node_modules/
+*.zip
+*.key
+*.pem
+*.local

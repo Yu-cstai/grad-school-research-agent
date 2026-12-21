@@ -1,0 +1,17 @@
+{
+  "name": "shore-research",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs",
+    "test": "node --test",
+    "check": "node tools/check.mjs",
+    "watch": "node tools/watch.mjs",
+    "live": "node tools/check.mjs --live"
+  }
+}

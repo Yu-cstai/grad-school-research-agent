@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>硕士选校测试 · 岸线</title>
+<style>body{font:16px/1.9 "Microsoft YaHei",sans-serif;background:#f3f5f3;color:#152e32;margin:0;display:grid;min-height:100vh;place-items:center}main{background:white;max-width:500px;padding:40px;border:1px solid #dde5df;border-radius:22px;margin:24px}h1{margin:.5em 0;font-size:30px}span{color:#0a7163;letter-spacing:2px;font-size:13px}a{display:inline-block;border-radius:9px;background:#126758;color:white;text-decoration:none;padding:8px 21px;margin:12px 0}code{background:#eef3ef;padding:4px 6px;border-radius:6px}p{color:#546362}small{color:#607970}</style>
+<main><span>岸线　/　硕士选校调研</span><h1 id="title">正在连接本地测试页…</h1><p id="help">服务启动后，本页会自动打开选校工具。</p><p>如果服务未运行，请双击 <code>D:\实习\启动选校.cmd</code>，保留启动窗口。</p><a href="http://127.0.0.1:4387/">打开测试网页 →</a><br><small>仅连接本机 · 127.0.0.1:4387</small></main>
+<script>
+function probe(){
+ const i=new Image();
+ i.onload=()=>location.replace('http://127.0.0.1:4387/');
+ i.onerror=()=>{document.getElementById('title').textContent='等待选校服务启动';setTimeout(probe,3000)};
+ i.src='http://127.0.0.1:4387/shore.svg?t='+Date.now();
+}
+probe();
+</script></html>
